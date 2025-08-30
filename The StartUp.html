@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StartUP</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    />
+
+    <style>
+      body {
+        background-color: black;
+        color: white;
+        font-family: "Montserrat", sans-serif;
+      }
+      .navbar {
+        position:sticky;
+        background-color: orange;
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+        padding: 5px 5px;
+        color: black;
+      }
+      .navbar .logo {
+        font-size: 25px;
+        font-weight: bold;
+        color: black;
+      }
+      .nav-links {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+      }
+      .nav-links a {
+        text-decoration: none;
+        color: black;
+      }
+      .intro {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 60px 40px;
+        font-family: 'Montserrat',sans-serif;
+      }
+      .intro-content{
+        flex:1;
+        max-width: 50%;
+      }
+      .intro .h1 {
+        font-size: 36px;
+        margin-bottom: 20px;
+        color: white;
+      }
+      .intro p {
+        font-size: 16px;
+        margin-bottom: 30px;
+        line-height: 1.6;
+        color:white;
+      }
+
+      .intro button {
+      margin-top: 20px;
+      background-color: orange;
+      color: black;
+      border: none;
+      padding: 12px 30px;
+      font-size: 16px;
+      font-weight: 600;
+      border-radius: 25px;
+    }
+
+     .intro img {
+      max-width: 300px;
+      border-radius: 10px;
+
+    }
+
+    .contact .h2 {
+      font-size: 28px;
+      margin-bottom: 30px;
+      color: orange;
+    }
+
+    
+
+    .contact-form input {
+      grid-column: span 2;
+      padding: 15px;
+      border-radius: 25px;
+      border: 2px solid orange;
+      background: none;
+      color: orange;
+      font-size: 16px;
+    }
+
+    .contact-form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      max-width: 500px;
+    }
+
+    .contact-form button {
+      
+      padding: 10px;
+      background-color: orange;
+      border: none;
+      border-radius: 20px;
+      font-size: 15px;
+      font-weight: bold;
+      color: black;
+    }
+
+    .table-section {
+      padding: 60px 10%;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      color: white;
+    }
+
+    th, td {
+      border: 1px solid orange;
+      padding: 15px;
+      text-align: left;
+    }
+
+    thead {
+      background: black;
+      color: orange;
+    }
+
+    tbody tr:nth-child(even) {
+      background: black;
+    }
+
+    tfoot {
+      background-color: orange;
+      color: black;
+      font-weight: bold;
+    }
+
+    </style>
+
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">Startup</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">Login</a></li>
+      </ul>
+    </nav>
+    <section class="intro">
+        <div class="intro-content">
+      <h1>Startup Landing Page</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum
+        commodo convallis nunc et rutrum. Mauris vel mauris sem. Mauris maximus
+        sagittis dolor non fringilla. Nam dolor sapien, porta et congue vitae,
+        ornare vel massa. Cras varius libero eu nulla congue pellentesque. Sed
+        at nibh eu dolor dapibus viverra quis at libero.
+      </p>
+      <button>Login</button>
+      <div class="img">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/0/03/Jeff_Bezos_visits_LAAFB_SMC_%283908618%29_%28cropped%29.jpeg"
+          alt="jef_img"
+        />
+      </div>
+      </div>
+    </section>
+
+    <section class="contact-form">
+      <h2>Contact Us</h2>
+      <input type="text" placeholder="Name" /><br />
+      <input type="text" placeholder="Email" /><br />
+      <input type="text" placeholder="Mobile Number" />
+      <input type="text" placeholder="City" /><br />
+      <button type="submit">Submit Form</button>
+    </section>
+    <section class="table">
+      <table>
+        <thead>
+          <tr>
+            <th>SNo.</th>
+            <th>Startup Name</th>
+            <th>Startup Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1.</td>
+            <td>Wowindia</td>
+            <td>A startup with Wow ideas.</td>
+          </tr>
+
+          <tr>
+            <td>2.</td>
+            <td>Lorem Ipsum</td>
+            <td>Lorem Ipsum Text</td>
+          </tr>
+
+          <tr>
+            <td>2.</td>
+            <td>Lorem Ipsum</td>
+            <td>Lorem Ipsum Text</td>
+          </tr>
+
+          <tr>
+            <td>2.</td>
+            <td>Lorem Ipsum</td>
+            <td>Lorem Ipsum Text</td>
+          </tr>
+
+          <tr>
+            <td>2.</td>
+            <td>Lorem Ipsum</td>
+            <td>Lorem Ipsum Text</td>
+          </tr>
+
+          <tr>
+            <td>2.</td>
+            <td>Lorem Ipsum</td>
+            <td>Lorem Ipsum Text</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td>00.</td>
+            <td>Final Footer</td>
+            <td>Lorem Ipsum Text</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+  </body>
+</html>
